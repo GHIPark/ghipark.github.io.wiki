@@ -6,7 +6,8 @@
 |rowspan="3"|Bread & Butter
 |-
 |Cheese
-|Ice cream
+|-
+|Yogurt
 |-
 |Cheese
 |Yogurt
