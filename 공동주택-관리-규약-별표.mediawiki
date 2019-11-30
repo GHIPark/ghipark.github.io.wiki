@@ -1,21 +1,14 @@
 = 별표 =
 {| class="wikitable"
-!colspan="6"|Shopping List
+!colspan="2"|Shopping List
 |-
 |Pie
 |rowspan="3"|Bread & Butter
-|Buns
-|Danish
-|colspan="2"|Croissant
 |-
 |Cheese
-|colspan="2"|Ice cream
-|Butter
-|Yogurt
+|Ice cream
 |-
 |Cheese
-|colspan="2"|Ice cream
-|Butter
 |Yogurt
 |}
 
