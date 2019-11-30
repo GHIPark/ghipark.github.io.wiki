@@ -33,3 +33,18 @@
 | ․어린이 놀이터, 주민운동시설, 경로당, 유치원 및 보육시설(개인에게 분양된 시설은 제외), 주민공동시설, 문고<br>
 ․그 밖에 거주자의 취미활동, 종교생활, 가정의례 및 주민봉사활동에 사용할 수 있는 시설 등
 |}
+
+{| class="wikitable"
+|- style="vertical-align:top;"
+| style="height:100px; width:100px; text-align:left;" | A
+| style="height:100px; width:100px; text-align:center;" | B
+| style="height:100px; width:100px; text-align:right;" | C
+|- style="vertical-align:middle;"
+| style="height:100px; width:100px; text-align:left;" | D
+| style="height:100px; width:100px; text-align:center;" | E
+| style="height:100px; width:100px; text-align:right;" | F
+|- style="vertical-align:bottom;"
+| style="height:100px; width:100px; text-align:left;" | G
+| style="height:100px; width:100px; text-align:center;" | H
+| style="height:100px; width:100px; text-align:right;" | I
+|}
