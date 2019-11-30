@@ -3,10 +3,15 @@
 !colspan="6"|Shopping List
 |-
 |Pie
-|rowspan="2"|Bread & Butter
+|rowspan="3"|Bread & Butter
 |Buns
 |Danish
 |colspan="2"|Croissant
+|-
+|Cheese
+|colspan="2"|Ice cream
+|Butter
+|Yogurt
 |-
 |Cheese
 |colspan="2"|Ice cream
